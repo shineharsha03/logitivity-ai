@@ -36,6 +36,21 @@ logitivity-ai/
 └── README.md
 ```
 
+## Quick Start
+
+1. **Clone and setup:**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/logitivity-ai.git
+   cd logitivity-ai
+   pip install pandas scikit-learn joblib fastapi uvicorn requests streamlit plotly
+   ```
+
+2. **Train model** (required on first run):
+   ```bash
+   python logitivity-ai/src/nhanes.py
+   ```
+   Place NHANES XPT files in `logitivity-ai/data/` (DEMO_L.xpt, BMX_L.xpt, BPXO_L.xpt).
+
 ## Setup
 
 ```bash

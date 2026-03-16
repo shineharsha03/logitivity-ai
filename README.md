@@ -40,7 +40,7 @@ logitivity-ai/
 
 1. **Clone and setup:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/logitivity-ai.git
+   git clone https://github.com/shineharsha03/logitivity-ai.git
    cd logitivity-ai
    pip install pandas scikit-learn joblib fastapi uvicorn requests streamlit plotly
    ```
